@@ -1,0 +1,9 @@
+[
+  {"titulo": "Estudar JavaScript", "descricao": "estudar mais js", "concluida": true },
+  {"titulo": "Estudar Java", "descricao": "estudar mais java", "concluida": false },
+  {"titulo": "Estudar Python", "descricao": "estudar mais py", "concluida": true },
+  {"titulo": "Estudar React", "descricao": "estudar mais react", "concluida": false },
+  {"titulo": "Estudar C#", "descricao": "estudar mais c#", "concluida": true },
+  {"titulo": "Estudar cobol", "descricao": "estudar mais cobol", "concluida": false },
+  {"titulo": "Estudar Typescript", "descricao": "estudar mais ts", "concluida": true }
+]
