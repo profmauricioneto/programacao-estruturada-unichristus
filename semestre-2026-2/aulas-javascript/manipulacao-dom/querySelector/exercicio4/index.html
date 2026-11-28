@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pedidos da Cafeteria</title>
+</head>
+
+<body>
+    <h2>Registro de Pedido</h2>
+
+    <label>Nome do cliente:</label>
+    <input type="text" id="cliente"><br><br>
+
+    <label>Número do pedido:</label>
+    <input type="number" id="pedido"><br><br>
+
+    <button onclick="registrarPedido()">Registrar
+        Pedido</button>
+
+    <p id="mensagem"></p>
+    <h3>Pedidos em preparo</h3>
+
+    <div class="alerta">
+        Pedido nº 100 registrado com sucesso para o cliente
+        Pedro.
+    </div>
+    <div class="alerta">
+        Pedido nº 101 registrado com sucesso para o cliente
+        Ana.
+    </div>
+    <div class="alerta">
+        Pedido nº 102 registrado com sucesso para o cliente
+        Lucas.
+    </div>
+
+    <ul>
+        <li class="preparo">Pedido #101 - João</li>
+        <li class="preparo">Pedido #102 - Ana</li>
+        <li>Pedido #103 - Carlos (Pronto)</li>
+        <li class="preparo">Pedido #104 - Maria</li>
+    </ul>
+
+
+    <h3>Pedidos prontos para retirada</h3>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
