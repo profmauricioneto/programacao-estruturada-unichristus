@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando a DOM</title>
+    <style>
+        * {
+            margin: 5px;
+            padding: 5px;
+        }
+
+        .quadrado {
+            width: 50;
+            height: 50;
+            background-color: blue;
+            border: 1px solid black;
+        }
+
+        .quadrado2 {
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="quadrados">
+        <div class="quadrado"></div>
+        <div class="quadrado"></div>
+        <div class="quadrado"></div>
+        <div class="quadrado2"></div>
+    </div>
+
+    <div id="conteudo"></div>
+
+    <button onclick="addConteudo()">Adicionar Conteúdo!</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
