@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+h1,
+#subtexto {
+  padding: 10px 0;
+  font: 1.1rem;
+}
+
+.vitoria {
+  font: 2rem;
+  color: green;
+}
+
+.falha {
+  font: 1.1rem;
+  color: red;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 5px 100px;
+}
+
+button {
+  margin: 10px;
+}

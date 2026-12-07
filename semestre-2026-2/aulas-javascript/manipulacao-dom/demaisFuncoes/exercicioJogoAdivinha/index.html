@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo do Adivinha</title>
+</head>
+
+<body>
+    <h1>Jogo do Adivinha</h1>
+    <p id="subtexto">Tente acertar o valor 0 a 100</p>
+
+    <p id="resultado" class="vitoria"></p>
+
+    <div>
+        <label>Chute: </label>
+        <input type="number" id="chute" min="0" max="100" step="1" />
+    </div>
+    <div>
+        <button id="add-chute">Chutar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
